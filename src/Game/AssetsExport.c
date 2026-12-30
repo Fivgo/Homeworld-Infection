@@ -19,6 +19,7 @@
 
 #include <ctype.h>
 #include <errno.h>
+#include <limits.h>                 // PATH_MAX (macOS: no other header here brings it in)
 #include <math.h>
 #include <stdarg.h>
 #include <stdio.h>
